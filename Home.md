@@ -12,7 +12,7 @@
 所使用的元件如下:
 
 1.AMB82-mini<br>
-![image](https://github.com/sudgrty0099/Final-Project/assets/162580039/c7bac9fd-1a31-4dda-bef6-061944c84d6b)
+<img src="https://github.com/sudgrty0099/Final-Project/assets/162580039/c7bac9fd-1a31-4dda-bef6-061944c84d6b" width="200">
 
 2.MPU6050（六軸慣性感測元件）<br>
 ![image](https://github.com/sudgrty0099/Final-Project/assets/162580039/f4f8be36-198e-4bc8-a5bd-1d058e6b059e)
@@ -21,7 +21,8 @@
 ![image](https://github.com/steak0069/test/assets/162581654/c584682d-4ce5-4b25-b393-23f4e4af1e15)
 
 4.SSD1306（顯示模組）<br>
-<img src="https://github.com/sudgrty0099/Final-Project/assets/162580039/3f582cd2-a75f-445b-9857-8fa739fcab32" width="200">
+<img src="https://github.com/steak0069/test/assets/162581654/4b33dd14-7d3b-4d46-9413-4f3103c70db9" width="200">
+
 
 5.鏡頭（影像處理和串流）<br>
 ![image](https://github.com/sudgrty0099/Final-Project/assets/162580039/02663f9b-ad58-4474-b901-7e96055d7591)
